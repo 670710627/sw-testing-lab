@@ -1,0 +1,11 @@
+﻿Test_Case_ID,น้ำหนักพัสดุ_kg,ระยะทาง_km,ประเภทสมาชิก,Expected_Result,เทคนิคที่ใช้
+H01,0.5,30,VIP,42.50 บาท,Equivalence Partitioning (EP)
+H02,2.5,120,VIP,127.50 บาท,Equivalence Partitioning (EP)
+H03,2.5,120,ปกติ,142.50 บาท,Equivalence Partitioning (EP)
+H04,2.5,120,ไม่เป็นสมาชิก,150.00 บาท,Equivalence Partitioning (EP)
+H05,7.0,100,VIP,212.50 บาท,Equivalence Partitioning (EP)
+H06,15.0,300,ปกติ,427.50 บาท,Equivalence Partitioning (EP)
+H07,0.09,50,VIP,ไม่รับจัดส่ง,Equivalence Partitioning (EP)
+H08,20.1,50,ปกติ,ไม่รับจัดส่ง,Equivalence Partitioning (EP)
+H09,2.5,501,VIP,255.00 บาท,Equivalence Partitioning (EP)
+H10,2.5,0,VIP,ข้อมูลระยะทางไม่ถูกต้อง (ข้อเสนอ),Equivalence Partitioning (EP)

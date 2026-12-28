@@ -1,0 +1,11 @@
+﻿Test_Case_ID,น้ำหนักพัสดุ_kg,ระยะทาง_km,ประเภทสมาชิก,Expected_Result,เทคนิคที่ใช้
+AI01,0.1,1,VIP,42.50 บาท,Boundary Value Analysis (BVA)
+AI02,1.0,50,ปกติ,47.50 บาท,Boundary Value Analysis (BVA)
+AI03,1.1,51,ไม่เป็นสมาชิก,150.00 บาท,Boundary Value Analysis (BVA)
+AI04,5.0,200,VIP,127.50 บาท,Boundary Value Analysis (BVA)
+AI05,5.1,201,ปกติ,285.00 บาท,Boundary Value Analysis (BVA)
+AI06,10.0,500,ไม่เป็นสมาชิก,300.00 บาท,Boundary Value Analysis (BVA)
+AI07,10.1,501,VIP,467.50 บาท,Boundary Value Analysis (BVA)
+AI08,20.0,50,VIP,297.50 บาท,Boundary Value Analysis (BVA)
+AI09,1.05,50,VIP,ต้องสอบถาม/Requirement ไม่ชัดเจน,Boundary Value Analysis (BVA)
+AI10,2.5,-10,VIP,ข้อมูลระยะทางไม่ถูกต้อง (ข้อเสนอ),Equivalence Partitioning (EP)
